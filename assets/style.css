@@ -1,0 +1,383 @@
+/* ==================== Frontend Styles ==================== */
+
+.sp-predictions-wrap {
+    max-width: 800px;
+    margin: 0 auto;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+.sp-round-block {
+    margin-bottom: 30px;
+}
+
+.sp-round-title {
+    font-size: 20px;
+    margin-bottom: 0;
+    padding-bottom: 0;
+    border-bottom: none;
+}
+
+.sp-round-status {
+    font-size: 12px;
+    padding: 2px 8px;
+    border-radius: 10px;
+    vertical-align: middle;
+}
+
+/* Round header with points */
+.sp-round-header {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #e2e8f0;
+}
+
+.sp-round-points-summary {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 2px;
+}
+
+.sp-round-total-points {
+    font-size: 0.8em;
+    font-weight: 500;
+    color: #2e7d32;
+    background: #e8f5e9;
+    padding: 4px 12px;
+    border-radius: 6px;
+}
+
+.sp-round-stats-detail {
+    font-size: 0.8em;
+    color: #666;
+}
+
+.sp-competition {
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    margin-bottom: 12px;
+    padding: 15px;
+    background: #fff;
+    transition: all 0.2s;
+}
+
+.sp-competition:hover {
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.sp-comp-disabled {
+    opacity: 0.5;
+}
+
+.sp-comp-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+    font-size: 13px;
+}
+
+.sp-league {
+    color: #64748b;
+    font-weight: 500;
+}
+
+.sp-time {
+    color: #64748b;
+}
+
+.sp-comp-status-badge {
+    padding: 2px 8px;
+    border-radius: 10px;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.sp-status-disabled {
+    background: #f1f5f9;
+    color: #64748b;
+}
+
+.sp-status-enabled {
+    background: #dcfce7;
+    color: #166534;
+}
+
+.sp-status-in_progress {
+    background: #fef9c3;
+    color: #854d0e;
+}
+
+.sp-status-finished {
+    background: #dbeafe;
+    color: #1e40af;
+}
+
+.sp-status-upcoming {
+    background: #f0f0f1;
+    color: #646970;
+}
+
+.sp-status-active {
+    background: #dcfce7;
+    color: #166534;
+}
+
+.sp-status-completed {
+    background: #dbeafe;
+    color: #1e40af;
+}
+
+.sp-comp-body {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.sp-team {
+    font-weight: 600;
+    font-size: 15px;
+    flex: 1;
+}
+
+.sp-home {
+    text-align: right;
+}
+
+.sp-away {
+    text-align: left;
+}
+
+.sp-score-area {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    justify-content: center;
+    min-width: 200px;
+}
+
+.sp-score-input {
+    width: 45px;
+    height: 36px;
+    text-align: center;
+    font-size: 16px;
+    font-weight: 700;
+    border: 2px solid #e2e8f0;
+    border-radius: 6px;
+    outline: none;
+}
+
+.sp-score-input:focus {
+    border-color: #3b82f6;
+}
+
+.sp-vs {
+    font-weight: 700;
+    color: #94a3b8;
+}
+
+.sp-submit-btn {
+    background: #3b82f6;
+    color: #fff;
+    border: none;
+    padding: 8px 14px;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.sp-submit-btn:hover {
+    background: #2563eb;
+}
+
+.sp-submit-btn:disabled {
+    background: #94a3b8;
+    cursor: not-allowed;
+}
+
+.sp-save-msg {
+    font-size: 12px;
+    min-width: 60px;
+}
+
+.sp-coming-soon {
+    color: #94a3b8;
+    font-style: italic;
+    font-size: 13px;
+}
+
+.sp-disabled-area {
+    justify-content: center;
+}
+
+.sp-locked {
+    flex-direction: column;
+    gap: 2px;
+}
+
+.sp-locked-score {
+    font-size: 18px;
+    font-weight: 700;
+    color: #1e293b;
+}
+
+.sp-locked-label {
+    font-size: 11px;
+    color: #64748b;
+}
+
+.sp-finished {
+    flex-direction: column;
+    gap: 4px;
+}
+
+.sp-actual-result {
+    font-size: 16px;
+}
+
+.sp-your-prediction {
+    font-size: 13px;
+    color: #64748b;
+}
+
+.sp-points-earned {
+    font-size: 14px;
+    font-weight: 700;
+    padding: 2px 10px;
+    border-radius: 10px;
+}
+
+.sp-points-5 {
+    background: #dcfce7;
+    color: #166534;
+}
+
+.sp-points-3 {
+    background: #dbeafe;
+    color: #1e40af;
+}
+
+.sp-points-0 {
+    background: #f1f5f9;
+    color: #64748b;
+}
+
+.sp-notice {
+    padding: 20px;
+    background: #fef9c3;
+    border-radius: 8px;
+    text-align: center;
+}
+
+/* ==================== Leaderboard ==================== */
+
+.sp-leaderboard-wrap {
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.sp-lb-title {
+    font-size: 22px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.sp-leaderboard-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.sp-leaderboard-table th,
+.sp-leaderboard-table td {
+    padding: 10px 12px;
+    text-align: center;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.sp-leaderboard-table th {
+    background: #f8fafc;
+    font-size: 13px;
+    text-transform: uppercase;
+    color: #64748b;
+}
+
+.sp-leaderboard-table tr:hover {
+    background: #f8fafc;
+}
+
+.sp-lb-current-user {
+    background: #eff6ff !important;
+}
+
+/* ==================== Responsive ==================== */
+
+@media (max-width: 600px) {
+    .sp-comp-body {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .sp-team {
+        text-align: center;
+    }
+
+    .sp-score-area {
+        min-width: auto;
+        flex-wrap: wrap;
+    }
+
+    .sp-comp-header {
+        flex-direction: column;
+        gap: 4px;
+        align-items: flex-start;
+    }
+
+    .sp-round-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 8px;
+    }
+
+    .sp-round-points-summary {
+        align-items: flex-start;
+    }
+}
+/* پیام‌های وضعیت فرم پیش‌بینی */
+.sp-save-msg {
+    display: inline-block;
+    margin-right: 8px;
+    font-size: 14px;
+    transition: opacity 0.3s ease;
+    min-height: 1em;
+}
+.sp-msg-loading { color: #666; }
+.sp-msg-success { color: #1a8754; font-weight: 600; }
+.sp-msg-error   { color: #dc3545; font-weight: 600; }
+
+/* دکمه در حالت loading */
+.sp-btn-loading {
+    opacity: 0.7;
+    cursor: not-allowed;
+    position: relative;
+}
+.sp-btn-loading::after {
+    content: '';
+    display: inline-block;
+    width: 12px;
+    height: 12px;
+    margin-right: 6px;
+    border: 2px solid #fff;
+    border-top-color: transparent;
+    border-radius: 50%;
+    animation: sp-spin 0.7s linear infinite;
+    vertical-align: middle;
+}
+@keyframes sp-spin {
+    to { transform: rotate(360deg); }
+}

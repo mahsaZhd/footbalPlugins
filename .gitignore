@@ -1,0 +1,36 @@
+# --- WordPress Plugin Specific ---
+# Exclude vendor directories (if using Composer)
+/vendor/
+
+# Node modules (if using build tools like Webpack/Gulp/NPM)
+/node_modules/
+
+# --- Build & Compiled Files ---
+# Compiled CSS/JS (if you track these, you might want to remove this line)
+# *.min.css
+# *.min.js
+# *.map
+
+# Build tools output
+/dist/
+/build/
+
+# --- Local Environment & Configs ---
+# Local WordPress setup or DB dumps
+*.sql
+*.sql.gz
+local-config.php
+wp-config.php
+
+# IDE / Editor Settings
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# --- Log Files ---
+debug.log
+*.log
+
+# --- Version Control ---
+.git/

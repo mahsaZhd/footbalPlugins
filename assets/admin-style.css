@@ -1,0 +1,66 @@
+/* ==================== Admin Styles ==================== */
+
+.sp-dashboard-cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.sp-card {
+    background: #fff;
+    border: 1px solid #ccd0d4;
+    border-radius: 8px;
+    padding: 20px 30px;
+    min-width: 150px;
+    text-align: center;
+}
+
+.sp-card h3 {
+    font-size: 28px;
+    margin: 0;
+    color: #1d2327;
+}
+
+.sp-card p {
+    margin: 5px 0 0;
+    color: #646970;
+}
+
+.sp-form-box {
+    background: #fff;
+    border: 1px solid #ccd0d4;
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 8px;
+}
+
+.sp-status {
+    padding: 3px 10px;
+    border-radius: 12px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.sp-status-upcoming,
+.sp-status-disabled {
+    background: #f0f0f1;
+    color: #646970;
+}
+
+.sp-status-active,
+.sp-status-enabled {
+    background: #d4edda;
+    color: #155724;
+}
+
+.sp-status-in_progress {
+    background: #fff3cd;
+    color: #856404;
+}
+
+.sp-status-completed,
+.sp-status-finished {
+    background: #cce5ff;
+    color: #004085;
+}
